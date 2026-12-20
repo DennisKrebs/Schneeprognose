@@ -1,0 +1,114 @@
+{
+  "updated": "20.12.2026",
+  "status": "Vorläufiger Stand – nicht erneut verifiziert",
+  "resorts": [
+    {
+      "id": "wurzeralm",
+      "name": "Wurzeralm",
+      "snow": {
+        "valley": 55,
+        "mid": 90,
+        "mountain": 125
+      },
+      "pistes": {
+        "open": 22,
+        "total": 22
+      },
+      "lifts": {
+        "open": 8,
+        "total": 8
+      },
+      "note": "Werte aus dem vorherigen Briefing; vor Reiseantritt offiziell prüfen."
+    },
+    {
+      "id": "hinterstoder",
+      "name": "Hinterstoder",
+      "snow": {
+        "valley": 50,
+        "mid": 80,
+        "mountain": 110
+      },
+      "pistes": {
+        "open": 34,
+        "total": 39
+      },
+      "lifts": {
+        "open": 10,
+        "total": 13
+      },
+      "note": "Werte aus dem vorherigen Briefing; vor Reiseantritt offiziell prüfen."
+    }
+  ],
+  "weatherNote": "Vorläufiger Modelltrend; keine bestätigte aktuelle Tagesprognose.",
+  "weather": {
+    "wurzeralm": [
+      {
+        "date": "28.12.",
+        "high": 4,
+        "low": -2,
+        "condition": "Schneeschauer",
+        "snow": null
+      },
+      {
+        "date": "29.12.",
+        "high": 5,
+        "low": -3,
+        "condition": "Wolkig",
+        "snow": null
+      },
+      {
+        "date": "30.12.",
+        "high": 5,
+        "low": -3,
+        "condition": "Regen möglich",
+        "snow": null
+      },
+      {
+        "date": "31.12.",
+        "high": 4,
+        "low": -3,
+        "condition": "Schnee möglich",
+        "snow": null
+      },
+      {
+        "date": "01.01.",
+        "high": 3,
+        "low": -4,
+        "condition": "Schnee möglich",
+        "snow": null
+      },
+      {
+        "date": "02.01.",
+        "high": 4,
+        "low": -7,
+        "condition": "Wolkig",
+        "snow": null
+      },
+      {
+        "date": "03.01.",
+        "high": 4,
+        "low": -7,
+        "condition": "Sonnig",
+        "snow": null
+      }
+    ],
+    "hinterstoder": []
+  },
+  "summary": "Vorläufig gute Aussichten am Berg; Schnee in den Ortszentren bleibt unsicher. Die bisherigen Werte müssen anhand der aktuellen offiziellen Meldungen bestätigt werden.",
+  "uncertainty": "Schneefallgrenze und Neuschneemengen für den Jahreswechsel sind noch nicht zuverlässig bestätigt. Fehlende Werte werden nicht geschätzt.",
+  "sources": [
+    {
+      "label": "Wurzeralm – offizielle Webcams",
+      "url": "https://skisport.com/wurzeralm/de/live-info/webcams"
+    },
+    {
+      "label": "Hinterstoder – offizielle Webcams",
+      "url": "https://skisport.com/hinterstoder/de/live-info/webcams"
+    },
+    {
+      "label": "GeoSphere Austria",
+      "url": "https://www.geosphere.at/"
+    }
+  ],
+  "history": []
+}
