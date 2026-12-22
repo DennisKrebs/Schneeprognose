@@ -1,14 +1,14 @@
 {
-  "updated": "20.12.2026",
-  "status": "Vorläufiger Stand – nicht erneut verifiziert",
+  "updated": "22.12.2026, 09:41 Uhr (MEZ)",
+  "status": "Betreiberbericht vom 22.12.2026, 08:43 Uhr verifiziert; Wetter = unsicherer Modelltrend",
   "resorts": [
     {
       "id": "wurzeralm",
       "name": "Wurzeralm",
       "snow": {
-        "valley": 55,
-        "mid": 90,
-        "mountain": 125
+        "valley": 30,
+        "mid": 80,
+        "mountain": 120
       },
       "pistes": {
         "open": 22,
@@ -18,7 +18,7 @@
         "open": 8,
         "total": 8
       },
-      "note": "Werte aus dem vorherigen Briefing; vor Reiseantritt offiziell prüfen."
+      "note": "HiWu-Betreiberbericht 22.12.2026, 08:43 MEZ: Messhöhen 810/1370/1430 m; griffig, letzter gemeldeter Schneefall 15.12., Neuschneemenge nicht angegeben. Aufstiegsspur und Schneeschuhtrail (4,7 km) offen; Hundezugang und Fußabstieg gesondert klären."
     },
     {
       "id": "hinterstoder",
@@ -33,69 +33,119 @@
         "total": 39
       },
       "lifts": {
-        "open": 10,
+        "open": 12,
         "total": 13
       },
-      "note": "Werte aus dem vorherigen Briefing; vor Reiseantritt offiziell prüfen."
+      "note": "HiWu-Betreiberbericht 22.12.2026, 08:43 MEZ: Messhöhen 590/1400/1858 m; griffig, letzter Schneefall 21.12., Neuschneemenge nicht angegeben. Talabfahrten, oberer und unterer Weltcupabschnitt sowie beide Schneeschuhtrails offen; mittlerer Weltcupabschnitt geschlossen."
     }
   ],
-  "weatherNote": "Vorläufiger Modelltrend; keine bestätigte aktuelle Tagesprognose.",
+  "weatherNote": "Ortsprognose wetter.com (Abruf 22.12.2026), 28.12.–03.01.; keine belastbaren täglichen Neuschneemengen für die Ortslagen. Bergprognosen separat in der Einschätzung. Keine garantierte Vorhersage.",
   "weather": {
     "wurzeralm": [
       {
         "date": "28.12.",
         "high": 4,
-        "low": -2,
-        "condition": "Schneeschauer",
+        "low": 3,
+        "condition": "Zeitweise leichter Regen",
         "snow": null
       },
       {
         "date": "29.12.",
-        "high": 5,
-        "low": -3,
-        "condition": "Wolkig",
+        "high": 3,
+        "low": 2,
+        "condition": "Stark bewölkt",
         "snow": null
       },
       {
         "date": "30.12.",
         "high": 5,
-        "low": -3,
-        "condition": "Regen möglich",
+        "low": -1,
+        "condition": "Wechselnd bewölkt",
         "snow": null
       },
       {
         "date": "31.12.",
-        "high": 4,
-        "low": -3,
-        "condition": "Schnee möglich",
+        "high": 5,
+        "low": 3,
+        "condition": "Teils sonnig",
         "snow": null
       },
       {
         "date": "01.01.",
-        "high": 3,
-        "low": -4,
-        "condition": "Schnee möglich",
+        "high": 6,
+        "low": 0,
+        "condition": "Vereinzelt leichter Regen",
         "snow": null
       },
       {
         "date": "02.01.",
         "high": 4,
-        "low": -7,
-        "condition": "Wolkig",
+        "low": 0,
+        "condition": "Zeitweise leichter Regen",
         "snow": null
       },
       {
         "date": "03.01.",
-        "high": 4,
-        "low": -7,
-        "condition": "Sonnig",
+        "high": 2,
+        "low": -1,
+        "condition": "Vereinzelt leichter Regen",
         "snow": null
       }
     ],
-    "hinterstoder": []
+    "hinterstoder": [
+      {
+        "date": "28.12.",
+        "high": 4,
+        "low": 3,
+        "condition": "Zeitweise leichter Regen",
+        "snow": null
+      },
+      {
+        "date": "29.12.",
+        "high": 3,
+        "low": 2,
+        "condition": "Stark bewölkt",
+        "snow": null
+      },
+      {
+        "date": "30.12.",
+        "high": 6,
+        "low": -1,
+        "condition": "Überwiegend wolkig",
+        "snow": null
+      },
+      {
+        "date": "31.12.",
+        "high": 6,
+        "low": 3,
+        "condition": "Teils sonnig",
+        "snow": null
+      },
+      {
+        "date": "01.01.",
+        "high": 6,
+        "low": 1,
+        "condition": "Teils sonnig",
+        "snow": null
+      },
+      {
+        "date": "02.01.",
+        "high": 5,
+        "low": 0,
+        "condition": "Vereinzelt leichter Regen",
+        "snow": null
+      },
+      {
+        "date": "03.01.",
+        "high": 2,
+        "low": -1,
+        "condition": "Vereinzelt leichter Regen",
+        "snow": null
+      }
+    ]
   },
-  "summary": "Vorläufig gute Aussichten am Berg; Schnee in den Ortszentren bleibt unsicher. Die bisherigen Werte müssen anhand der aktuellen offiziellen Meldungen bestätigt werden.",
-  "uncertainty": "Schneefallgrenze und Neuschneemengen für den Jahreswechsel sind noch nicht zuverlässig bestätigt. Fehlende Werte werden nicht geschätzt.",
+  "summary": "Wurzeralm: alle 22 Pistenkilometer und 8 Anlagen offen. Hinterstoder: 34 von 39 km und 12 von 13 Anlagen offen. Offiziell griffiger Schnee, beide Gebiete mit geöffneten Schneeschuhtrails. In den Ortslagen deutet wetter.com zum Jahreswechsel auf tagsüber +2 bis +6 °C und teilweise Regen, nachts lokal Frost. Schneehoehen.de zeigt als alternatives Szenario für 28.12.–03.01. am Berg durchgehend Frost und Schneefallgrenzen grob zwischen 400 und 800 m. LiftRadar-Modell: Wurzeralm etwa 8 cm Neuschnee am Berg für 28.12.–03.01.; Hinterstoder älterer Modellstand vom 20.12. mit rund 29 cm für 28.12.–02.01., 03.01. fehlt. Große Modellabweichungen: keine gesicherte Schneemenge. Gute Ausgangslage für Skifahren; natürliche Schneedecke im Tal und abseits der Pisten unsicher.",
+  "uncertainty": "Schneehöhen laut Betreiber an den genannten Messhöhen, nicht flächendeckend. Schneefallgrenze ist nicht die Nullgradgrenze. Aktuelle Neuschneemenge im Betreiberbericht fehlt. Wettermodelle widersprechen sich insbesondere bei Niederschlag und Temperatur; Ortsprognose und Bergschnee dürfen nicht vermischt werden. Webcam-Seiten und Feratel-Player erreichbar, Livebilder nicht visuell verifiziert. Hundezugang, Lawinenlage, Wege- und Liftstatus tagesaktuell prüfen.",
   "sources": [
     {
       "label": "Wurzeralm – offizielle Webcams",
@@ -108,7 +158,49 @@
     {
       "label": "GeoSphere Austria",
       "url": "https://www.geosphere.at/"
+    },
+    {
+      "label": "HiWu – offizieller Schnee- und Pistenbericht",
+      "url": "https://sdds4.intermaps.com/hinterstoder_wurzeralm/report_hinterstoder_wurzeralm.aspx?lang=de"
+    },
+    {
+      "label": "Wurzeralm – offizielles Wetter",
+      "url": "https://skisport.com/wurzeralm/de/live-info/wetter"
+    },
+    {
+      "label": "Hinterstoder – offizielles Wetter",
+      "url": "https://skisport.com/hinterstoder/en/live-info/weather"
+    },
+    {
+      "label": "wetter.com – Spital am Pyhrn, 16-Tage-Trend",
+      "url": "https://at.wetter.com/wetter_aktuell/wettervorhersage/16_tagesvorhersage/oesterreich/spital-am-pyhrn/ATAT30591.html"
+    },
+    {
+      "label": "wetter.com – Hinterstoder, 16-Tage-Trend",
+      "url": "https://at.wetter.com/wetter_aktuell/wettervorhersage/16_tagesvorhersage/oesterreich/hinterstoder/ATAT30227.html"
+    },
+    {
+      "label": "Schneehoehen.de – Wurzeralm, Bergwetter und Schneefallgrenze",
+      "url": "https://www.schneehoehen.de/skigebiete/wetter/wurzeralm"
+    },
+    {
+      "label": "Schneehoehen.de – Hinterstoder, Bergwetter und Schneefallgrenze",
+      "url": "https://www.schneehoehen.de/skigebiete/wetter/hinterstoder"
+    },
+    {
+      "label": "LiftRadar – Wurzeralm, Modellprognose",
+      "url": "https://liftradar.eu/de/resort/at/wurzeralm"
+    },
+    {
+      "label": "LiftRadar – Hinterstoder, Modellprognose",
+      "url": "https://liftradar.eu/de/resort/at/hinterstoder"
     }
   ],
-  "history": []
+  "history": [
+    {
+      "date": "22.12.2026",
+      "wurzeralm": 120,
+      "hinterstoder": 110
+    }
+  ]
 }
