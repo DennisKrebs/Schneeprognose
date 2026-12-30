@@ -1,6 +1,6 @@
 {
-  "updated": "29.12.2026, 07:26 Uhr (MEZ)",
-  "status": "Betreiberbericht 29.12.2026, 06:58:22 MEZ (vor Betriebsbeginn); Bergprognosen geprüft am 29.12.",
+  "updated": "30.12.2026, 07:25 Uhr (MEZ)",
+  "status": "Betreiberbericht 30.12.2026, 06:55:41 MEZ (vor Betriebsbeginn); Bergprognosen geprüft am 30.12.",
   "resorts": [
     {
       "id": "wurzeralm",
@@ -18,7 +18,7 @@
         "open": 8,
         "total": 8
       },
-      "note": "HiWu 29.12., 06:58 MEZ: 810/1370/1430 m; griffig, 5 cm zuletzt gemeldeter Neuschnee vom 28.12. Angebot laut Betreiber vor Betriebsbeginn; Standseilbahn regulär ab 08:30, Berglifte ab 09:00."
+      "note": "HiWu 30.12., 06:55 MEZ: 810/1370/1430 m; griffig, unveränderte Schneehöhen. 5 cm zuletzt gemeldeter Neuschnee, letzter Schneefall 29.12.; nicht als heutiger Neuschnee interpretieren. Standseilbahn regulär ab 08:30, Berglifte ab 09:00."
     },
     {
       "id": "hinterstoder",
@@ -36,60 +36,60 @@
         "open": 10,
         "total": 13
       },
-      "note": "HiWu 29.12., 06:58 MEZ: 590/1400/1858 m; griffig, 3 cm Neuschnee (29.12.). Gegenüber 28.12. Alm −15 cm, Berg +20 cm; Änderung der gemeldeten Schneehöhe ist nicht gleich Neuschnee. 2 Lifte weniger als im gestrigen Morgenbericht. Hössbahn regulär ab 08:30, Höss-Express ab 08:45; kurzfristige Änderungen möglich."
+      "note": "HiWu 30.12., 06:55 MEZ: 590/1400/1858 m; griffig, 0 cm Neuschnee, letzter Schneefall 29.12. Schnee- und Angebotszahlen unverändert. Hössbahn regulär ab 08:30, Höss-Express ab 08:45. Mittlerer Abschnitt der Hannes-Trinkl-Weltcupabfahrt geschlossen."
     }
   ],
-  "weatherNote": "28.12.: archivierte Prognose vom Vortag, keine Messung. 29.–31.12.: Temperatur und Bedingungen aus den offiziellen Bergwetterseiten beider Gebiete (genaue Prognosehöhe nicht angegeben). 01.–03.01.: gemeinsames regionales GeoSphere-Höhenmodell auf 1860 m via snow.cz; Temperaturspanne aus vier Sechsstundenwerten, nicht separate lokale Tagesextrema. Schneemengen für 29.12.–03.01. sind regionale Modellsummen auf 1860 m, keine Messungen; am 29.12. entfallen 2 cm auf 00–06 Uhr, danach modelliert 0 cm. Kein Talwetter in der Bergprognose.",
+  "weatherNote": "28.–29.12.: archivierte Prognosen, keine nachträglichen Messwerte. 30.12.–01.01.: Temperatur und Bedingungen laut Betreiber-Bergwetter (genaue Prognosehöhe nicht genannt), ergänzt um regionalen Windtrend. 02.–03.01.: gemeinsames GeoSphere-Höhenmodell via snow.cz für 1860 m; Temperaturspanne aus vier Sechsstundenwerten, nicht separate lokale Tagesextrema. Schneemengen 30.12.–03.01. sind modellierte Tagesadditionen auf 1860 m (0/8/1/4/10 cm), keine Messungen und nicht auf alle Höhen übertragbar. Kein Talwetter in der Bergprognose.",
   "weather": {
     "wurzeralm": [
       {
         "date": "28.12.",
         "high": -1,
         "low": -6,
-        "condition": "Schneefall, nachmittags kräftiger (gestrige Prognose)",
+        "condition": "Schneefall, nachmittags kräftiger (archivierte Prognose, keine Messung)",
         "snow": 10
       },
       {
         "date": "29.12.",
         "high": 0,
         "low": -4,
-        "condition": "Schnee klingt bis Mittag ab, danach Auflockerungen",
+        "condition": "Schnee klingt bis Mittag ab, danach Auflockerungen (archivierte Prognose, keine Messung)",
         "snow": 2
       },
       {
         "date": "30.12.",
         "high": 2,
-        "low": -4,
-        "condition": "Zeitweise sonnig, weitgehend trocken",
+        "low": -5,
+        "condition": "Wolken und zeitweise Sonne, bis Abend weitgehend trocken",
         "snow": 0
       },
       {
         "date": "31.12.",
-        "high": 0,
+        "high": 1,
         "low": -6,
-        "condition": "Zunächst Sonne, später zunehmend Schnee",
-        "snow": 7
+        "condition": "Zunächst etwas Sonne möglich, später zunehmend Schneefall",
+        "snow": 8
       },
       {
         "date": "01.01.",
-        "high": -5,
-        "low": -7,
-        "condition": "Kalt, nachmittags Auflockerungen",
-        "snow": 0
+        "high": -4,
+        "low": -8,
+        "condition": "Zeitweise Sonne, tagsüber meist trocken; regional ab Nachmittag starker Wind möglich",
+        "snow": 1
       },
       {
         "date": "02.01.",
         "high": -5,
         "low": -7,
-        "condition": "Viele Wolken, später Schneeschauer",
-        "snow": 3
+        "condition": "Auflockerungen und Schneeschauer; vormittags windig (regionales Modell)",
+        "snow": 4
       },
       {
         "date": "03.01.",
-        "high": -6,
-        "low": -8,
-        "condition": "Wolkig bis bedeckt, zeitweise Schnee",
-        "snow": 9
+        "high": -7,
+        "low": -10,
+        "condition": "Bedeckt, zeitweise Schnee (regionales Modell)",
+        "snow": 10
       }
     ],
     "hinterstoder": [
@@ -97,55 +97,55 @@
         "date": "28.12.",
         "high": -2,
         "low": -7,
-        "condition": "Kräftiger Schneefall, trüb (gestrige Prognose)",
+        "condition": "Kräftiger Schneefall, trüb (archivierte Prognose, keine Messung)",
         "snow": 10
       },
       {
         "date": "29.12.",
         "high": -2,
         "low": -5,
-        "condition": "Schnee klingt bis Mittag ab, danach Auflockerungen",
+        "condition": "Schnee klingt bis Mittag ab, danach Auflockerungen (archivierte Prognose, keine Messung)",
         "snow": 2
       },
       {
         "date": "30.12.",
         "high": 1,
         "low": -5,
-        "condition": "Zeitweise Sonne, meist trocken",
+        "condition": "Wolken und zeitweise Sonne, bis Abend weitgehend trocken",
         "snow": 0
       },
       {
         "date": "31.12.",
-        "high": -1,
+        "high": 0,
         "low": -7,
-        "condition": "Zunächst Sonne, später zunehmend Schnee",
-        "snow": 7
+        "condition": "Zunächst etwas Sonne möglich, später zunehmend Schneefall",
+        "snow": 8
       },
       {
         "date": "01.01.",
-        "high": -5,
-        "low": -7,
-        "condition": "Kalt, nachmittags Auflockerungen",
-        "snow": 0
+        "high": -4,
+        "low": -9,
+        "condition": "Zeitweise Sonne, tagsüber meist trocken; regional ab Nachmittag starker Wind möglich",
+        "snow": 1
       },
       {
         "date": "02.01.",
         "high": -5,
         "low": -7,
-        "condition": "Viele Wolken, später Schneeschauer",
-        "snow": 3
+        "condition": "Auflockerungen und Schneeschauer; vormittags windig (regionales Modell)",
+        "snow": 4
       },
       {
         "date": "03.01.",
-        "high": -6,
-        "low": -8,
-        "condition": "Wolkig bis bedeckt, zeitweise Schnee",
-        "snow": 9
+        "high": -7,
+        "low": -10,
+        "condition": "Bedeckt, zeitweise Schnee (regionales Modell)",
+        "snow": 10
       }
     ]
   },
-  "summary": "29.12.: Wurzeralm −4 bis 0 °C, Hinterstoder −5 bis −2 °C laut Betreiber-Bergwetter. Vormittags Restschnee, ab Mittag nachlassend, mögliche Sonnenfenster. GeoSphere regional Schneefallgrenze 1000–1200 m; Modell auf 1860 m vormittags 30 km/h Westwind, Böen bis 55 km/h, nachmittags 25 km/h, Böen bis 40 km/h; Nebelwahrscheinlichkeit 30 % bzw. 0 % (Modell, keine Sichtmessung). Wurzeralm 35/110/145 cm, 22/22 km, 8/8 Lifte; Hinterstoder 50/85/160 cm, 35/39 km, 10/13 Lifte (Betreiber 06:58 vor Öffnung). Wurzeralm bietet vollständiges gemeldetes Angebot; für Hinterstoder spricht kälteres Bergwetter. Vor Abfahrt Live-Status und Sicht prüfen; Nachmittag tendenziell günstiger. 30.12. meist trocken, 31.12. wieder Schnee möglich, Neujahr kühler und auflockernd.",
-  "uncertainty": "Schneehöhen an unterschiedlichen Betreiber-Messhöhen, Änderungen nicht gleich Neuschneemenge. Wurzeralm 5 cm Neuschnee zuletzt am 28.12., nicht als heutiger Neuschnee interpretieren. Die Webcam-Player wurden geprüft, aktuelle hinreichend beleuchtete Bilder waren nicht visuell verifizierbar; kein Nebelnachweis. Angezeigte Stationswindwerte ohne gesicherten Messzeitpunkt werden nicht als aktuelle Messung gewertet. Windangaben sind regionale Prognosen auf 1860 m; lokale Böen und kurzfristige Liftänderungen möglich. Prognose ab Jahreswechsel unsicher.",
+  "summary": "30.12.: offizielles Bergwetter Wurzeralm −5 bis +2 °C, Hinterstoder −5 bis +1 °C; wechselnd bewölkt, zeitweise Sonne möglich, bis Abend meist trocken. Regionales GeoSphere-Modell auf 1860 m: 6–12/12–18 Uhr jeweils 0 °C, Wind 10/10 km/h, Spitzen 25/25 km/h, Nebelwahrscheinlichkeit 0/0 %, 0 cm Schnee; Schneefallgrenze modelliert 2100/2300 m bei trockener Prognose. HiWu 06:55 vor Öffnung: Wurzeralm 35/110/145 cm, 22/22 km, 8/8 Lifte; Hinterstoder 50/85/160 cm, 35/39 km, 10/13 Lifte. Alle diese Werte gegenüber gestern unverändert. Hinterstoder für heute wegen größerer verfügbarer Pistenlänge und kühlerer Bergprognose bevorzugt, Wurzeralm bei Wunsch nach vollem Angebot. Vor Abfahrt Live-Status prüfen. Silvester zunehmend Schnee, Schneefallgrenze regional 900 auf 700 m tagsüber; Neujahr mögliche starke Böen bis 70 km/h nachmittags auf 1860 m.",
+  "uncertainty": "Aktuelle Betreiber-Schneehöhen sind an unterschiedlichen Messhöhen angegeben. Wurzeralm 5 cm ist zuletzt gemeldeter Neuschnee bei letztem Schneefall am 29.12., nicht als Neuschnee am 30.12. gesichert. Webcams und Feratel-Player erreichbar, keine aktuellen ausreichend beleuchteten Einzelbilder visuell verifizierbar. Kein Nebelnachweis. Wind und Sicht sind Prognosen auf 1860 m, keine Messungen; lokale Abweichungen und kurzfristige Betriebseinschränkungen möglich. GeoSphere-Regionalbericht vom 29.12., 14:17, erwartet viele Wolken und wenige Aufhellungen; Sonne nicht garantiert. Neuschneemengen und Wind ab Jahreswechsel unsicher.",
   "sources": [
     {
       "label": "Wurzeralm – offizielle Webcams",
@@ -242,6 +242,14 @@
     {
       "label": "Alpenverein – GeoSphere Alpenwetter",
       "url": "https://www.alpenverein.at/portal/wetter/text.php"
+    },
+    {
+      "label": "Hinterstoder – Webcams (EN)",
+      "url": "https://skisport.com/hinterstoder/en/live-info/webcams"
+    },
+    {
+      "label": "Wurzeralm – Webcams (EN)",
+      "url": "https://skisport.com/wurzeralm/en/live-info/webcams"
     }
   ],
   "history": [
@@ -267,6 +275,11 @@
     },
     {
       "date": "29.12.2026",
+      "wurzeralm": 145,
+      "hinterstoder": 160
+    },
+    {
+      "date": "30.12.2026",
       "wurzeralm": 145,
       "hinterstoder": 160
     }
